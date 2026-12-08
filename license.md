@@ -131,4 +131,4 @@ whole thing is rebuilt each patch anyway, that difference is small.
 
 ---
 
-*ark-survival-evolved-enhancer-pack · Updated 2026-12-07 · Shared under the MIT License*
+*ark-survival-evolved-enhancer-pack · Updated 2026-12-08 · Shared under the MIT License*
